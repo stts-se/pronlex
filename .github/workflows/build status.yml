@@ -5,9 +5,9 @@ name: Build Status
 
 on:
   push:
-    branches: [ "master", "mvp_may_2026" ]
+    branches: [ "master" ]
   pull_request:
-    branches: [ "master", "mvp_may_2026" ]
+    branches: [ "master" ]
 
 jobs:
 
