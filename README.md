@@ -125,7 +125,7 @@ bash scripts/start_server.sh -h
 ```
 
 
-### IV. Advanced usage: Create a lexicon database file and look up a word (for Sqlite configuration)
+### IV. Advanced usage: Create a lexicon database file and look up a word (for Sqlite configuration) - examples may be deprecated, check and update if needed
 
 1) Download an SQL lexicon dump file. In the following example, we use a Swedish lexicon: `https://github.com/stts-se/wikispeech-lexdata/blob/master/sv-se/nst/swe030224NST.pron-ws.utf8.sqlite.sql.gz`
 
